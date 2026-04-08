@@ -1,0 +1,47 @@
+# Java
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.classpath.bak
+.factorypath
+.springBeans
+.sts4-cache
+.sts4-cache/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+
+# Maven
+target/
+.m2/
+
+# Spring Boot
+application-*.properties
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
